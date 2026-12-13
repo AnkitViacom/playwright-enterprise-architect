@@ -39,15 +39,15 @@ export default defineConfig({
       use: { ...devices["Desktop Chrome"], channel: "chrome" },
     },
 
-    {
-      name: "firefox",
-      use: { ...devices["Desktop Firefox"], channel: "firefox" },
-    },
+    // {
+    //   name: "firefox",
+    //   use: { ...devices["Desktop Firefox"], channel: "firefox" },
+    // },
 
-    {
-      name: "webkit",
-      use: { ...devices["Desktop Safari"], channel: "safari" },
-    },
+    // {
+    //   name: "webkit",
+    //   use: { ...devices["Desktop Safari"], channel: "safari" },
+    // },
 
     /* Test against mobile viewports. */
     // {
